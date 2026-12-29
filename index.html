@@ -15,6 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/portfolio.css">
+  <script src="./assets/hero-scene.js" defer></script>
   <script src="./assets/portfolio.js" defer></script>
 </head>
 <body>
@@ -40,12 +41,13 @@
   <main id="top">
     <section class="hero section-shell">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> INDEPENDENT SOFTWARE DEVELOPER <span class="eyebrow-divider">/</span> STUDENT BUILDER</div>
-        <h1>Engineering<br><em>what’s next.</em></h1>
-        <p class="hero-lede">I build practical software, explore local AI, and study the systems that make technology dependable.</p>
+        <div class="eyebrow"><span class="eyebrow-dot"></span> INDEPENDENT BUILDER <span class="eyebrow-divider">/</span> SYSTEMS & AI EXPLORATION</div>
+        <h1>Build with intent.<br><em>Think in systems.</em></h1>
+        <p class="hero-lede">I’m a student developer building practical software and exploring local AI, digital provenance, and the engineering beneath dependable systems.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#work">Explore selected work <span>↘</span></a>
           <a class="button button-quiet" href="https://github.com/xai-bjr" target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a>
+          <a class="text-link" href="./docs/engineering-brief.md">Read the technical brief <span>↗</span></a>
         </div>
         <div class="hero-footnote">
           <span class="footnote-line"></span>
@@ -55,8 +57,9 @@
 
       <div class="hero-stage" aria-label="Abstract interactive three-dimensional orbital object">
         <div class="stage-grid"></div>
-        <div class="stage-label stage-label-top"><span>TV / 001</span><span>FORM IN MOTION</span></div>
+        <div class="stage-label stage-label-top"><span>TV / 001</span><span>REAL-TIME WEBGL STUDY</span></div>
         <div class="orbital-system" id="orbital-system">
+          <canvas id="hero-scene" class="hero-scene" aria-hidden="true"></canvas>
           <div class="orbit orbit-a"><i></i></div>
           <div class="orbit orbit-b"><i></i></div>
           <div class="orbit orbit-c"><i></i></div>
@@ -72,7 +75,7 @@
         <div class="stage-caption"><span class="caption-index">01</span><span>IDEAS → SYSTEMS → REALITY</span></div>
         <div class="stage-coordinates">SYSTEMS&nbsp; / &nbsp;ENGINEERING</div>
       </div>
-      <div class="hero-bottom-rule"><span>SCROLL TO EXPLORE</span><span class="scroll-arrow">↓</span><span>01 — 05</span></div>
+      <div class="hero-bottom-rule"><span>INDEPENDENT WORK / OPEN SOURCE</span><span class="scroll-arrow">↓</span><span>PORTFOLIO / 2026</span></div>
     </section>
 
     <section class="intro-band">
@@ -186,6 +189,54 @@
       </div>
     </section>
 
+    <section class="engineering-section">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <div><span class="section-index">03 / ENGINEERING NOTES</span><h2>Show the <em>working.</em></h2></div>
+          <p class="section-aside">A closer look at the technical decisions behind selected builds. Architecture, trade-offs, and limitations belong in the story.</p>
+        </div>
+        <div class="engineering-grid">
+          <article class="engineering-card reveal">
+            <div class="engineering-card-top"><span>NOTE 01 / PROVENANCE</span><span class="readiness readiness-prototype">0.4 PROTOTYPE</span></div>
+            <h3>TraceSeed</h3>
+            <p class="engineering-summary">A local evidence graph for file lineage and recorded transformations.</p>
+            <div class="architecture-flow"><span>FILES</span><i>→</i><span>SHA-256</span><i>→</i><span>EVENT LOG</span><i>→</i><span>MANIFEST</span></div>
+            <ul>
+              <li>Hash-linked event history and manifest validation.</li>
+              <li>Local ECDSA P-256 signing and optional RFC 3161 timestamp verification.</li>
+              <li>Separates user-entered transformation claims from observed filesystem events.</li>
+            </ul>
+            <div class="engineering-links"><a href="https://github.com/xai-bjr/TraceSeeds" target="_blank" rel="noreferrer">Source repository ↗</a><a href="https://github.com/xai-bjr/TraceSeeds/tree/main/docs" target="_blank" rel="noreferrer">Technical docs ↗</a></div>
+          </article>
+          <article class="engineering-card reveal">
+            <div class="engineering-card-top"><span>NOTE 02 / LOCAL INFERENCE</span><span class="readiness readiness-alpha">0.5.0 ALPHA</span></div>
+            <h3>Zephyron AI</h3>
+            <p class="engineering-summary">A Linux-primary document assistant designed around local retrieval and local inference.</p>
+            <div class="architecture-flow"><span>FILES</span><i>→</i><span>SQLITE</span><i>→</i><span>RETRIEVAL</span><i>→</i><span>OLLAMA</span></div>
+            <ul>
+              <li>BM25 search works without an LLM service.</li>
+              <li>Optional local embeddings enable hybrid retrieval.</li>
+              <li>Cloud inference and GPU performance certification are not claimed.</li>
+            </ul>
+            <div class="engineering-links"><a href="https://github.com/xai-bjr/ZEPHYRON-AI" target="_blank" rel="noreferrer">Source repository ↗</a><a href="https://github.com/xai-bjr/ZEPHYRON-AI/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noreferrer">Architecture ↗</a></div>
+          </article>
+          <article class="engineering-card reveal">
+            <div class="engineering-card-top"><span>NOTE 03 / APPLICATION RELIABILITY</span><span class="readiness readiness-build">WORKING BUILD</span></div>
+            <h3>LibraryPro</h3>
+            <p class="engineering-summary">A practical information system with role-aware workflows and data recovery controls.</p>
+            <div class="architecture-flow"><span>ROLES</span><i>→</i><span>WORKFLOWS</span><i>→</i><span>AUDIT</span><i>→</i><span>BACKUP</span></div>
+            <ul>
+              <li>Flask + SQLite with administrator and librarian roles.</li>
+              <li>Circulation, renewals, fine payments, audit history, and validated restore.</li>
+              <li>Repository documents 16 automated test methods.</li>
+            </ul>
+            <div class="engineering-links"><a href="https://github.com/xai-bjr/LibraryPro" target="_blank" rel="noreferrer">Source repository ↗</a><a href="https://github.com/xai-bjr/LibraryPro/tree/main/tests" target="_blank" rel="noreferrer">Test suite ↗</a></div>
+          </article>
+        </div>
+        <div class="truth-note reveal"><span class="truth-symbol">◆</span><p><strong>Clear status is part of the engineering.</strong> These are independent prototypes and application projects, not claims of production certification, security accreditation, or benchmarked GPU performance.</p></div>
+      </div>
+    </section>
+
     <section class="content-section section-shell" id="stack">
       <div class="section-heading reveal">
         <div><span class="section-index">03 / CAPABILITIES</span><h2>The tools are means.<br><em>The thinking is the work.</em></h2></div>
@@ -203,7 +254,8 @@
           <span>Python</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Flask</span><span>Django</span><span>SQLite</span><span>Git</span><span>GitHub</span><span>Linux</span><span>Ollama</span>
         </div>
       </div>
-      <div class="learning-row reveal"><span class="learning-label">CURRENT LEARNING VECTOR</span><p>Computer networking <i>·</i> Linux administration <i>·</i> Docker <i>·</i> CI/CD <i>·</i> Secure application design</p></div>
+      <div class="learning-row reveal"><span class="learning-label">CURRENT LEARNING VECTOR</span><p>Computer networking <i>·</i> Linux systems <i>·</i> deployment discipline <i>·</i> local model execution <i>·</i> fundamentals of performance-oriented computing</p></div>
+      <div class="frontier-note reveal"><div><span class="section-index">NEXT FRONTIER</span><h3>Understand the layers<br>beneath the interface.</h3></div><p>My next learning path is deeper systems knowledge: how operating systems, networks, data movement, and model execution shape the software people experience. I’m documenting the learning as I build.</p></div>
     </section>
 
     <section class="contact-section" id="contact">
