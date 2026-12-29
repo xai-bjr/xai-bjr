@@ -7,6 +7,9 @@ on:
     paths:
       - "index.html"
       - "assets/**"
+      - "docs/**"
+      - "README.md"
+      - ".nojekyll"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
