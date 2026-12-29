@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-labelledby="title desc">
+  <title id="title">TechValorPK — independent software builder</title>
+  <desc id="desc">A cinematic graphite and warm-metal hero with a luminous three-dimensional orbital core, fine technical grids, and the TechValorPK identity.</desc>
+  <defs>
+    <radialGradient id="bg" cx="76%" cy="46%" r="78%">
+      <stop offset="0" stop-color="#24221e"/>
+      <stop offset=".42" stop-color="#111210"/>
+      <stop offset="1" stop-color="#070808"/>
+    </radialGradient>
+    <radialGradient id="sphere" cx="33%" cy="25%" r="78%">
+      <stop offset="0" stop-color="#fff8e8"/>
+      <stop offset=".12" stop-color="#d8c49d"/>
+      <stop offset=".38" stop-color="#8c7651"/>
+      <stop offset=".7" stop-color="#302b23"/>
+      <stop offset="1" stop-color="#0c0d0d"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff4d7"/>
+      <stop offset=".34" stop-color="#c9ad79"/>
+      <stop offset=".72" stop-color="#766144"/>
+      <stop offset="1" stop-color="#eee0c2"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8c7755" stop-opacity="0"/>
+      <stop offset=".52" stop-color="#d5bd91" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#8c7755" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#c3a16b" stop-opacity=".24"/>
+      <stop offset=".55" stop-color="#c3a16b" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#c3a16b" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="11" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <clipPath id="sphereClip"><circle cx="940" cy="282" r="137"/></clipPath>
+    <pattern id="microgrid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#b79b6d" stroke-opacity=".09" stroke-width=".7"/>
+      <circle cx="0" cy="0" r="1" fill="#d5bd91" fill-opacity=".18"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="560" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="560" rx="24" fill="url(#microgrid)" opacity=".38"/>
+  <ellipse cx="940" cy="285" rx="340" ry="280" fill="url(#halo)"/>
+  <ellipse cx="940" cy="285" rx="188" ry="170" fill="#c29f67" opacity=".12" filter="url(#soft)"/>
+
+  <g fill="#e8dcc4" opacity=".58">
+    <circle cx="684" cy="115" r="1.2"/><circle cx="1127" cy="94" r="1"/><circle cx="1170" cy="404" r="1.4"/>
+    <circle cx="791" cy="470" r="1"/><circle cx="1060" cy="500" r="1.1"/><circle cx="1211" cy="220" r="1"/>
+    <circle cx="618" cy="350" r="1.1"/><circle cx="1011" cy="62" r=".9"/>
+  </g>
+
+  <g font-family="Inter,ui-sans-serif,system-ui,sans-serif">
+    <text x="76" y="82" fill="#c5aa79" font-size="13" letter-spacing="4.8" font-weight="700">INDEPENDENT SOFTWARE ENGINEERING</text>
+    <path d="M76 108H470" stroke="url(#line)" stroke-width="1"/>
+    <text x="72" y="226" fill="#f5f0e6" font-size="76" font-weight="750" letter-spacing="-4">TECHVALOR</text>
+    <text x="76" y="303" fill="#d4bd91" font-size="76" font-weight="750" letter-spacing="-4">PK<tspan fill="#f5f0e6">.</tspan></text>
+    <text x="80" y="359" fill="#e2ded4" font-size="19" font-weight="400" letter-spacing=".5">Build with intent. Engineer with discipline.</text>
+    <text x="80" y="397" fill="#938d80" font-size="14" letter-spacing="1.1">SOFTWARE  /  SYSTEMS  /  LOCAL AI</text>
+    <g transform="translate(80 454)">
+      <rect width="160" height="34" rx="17" fill="#d2bb8d" fill-opacity=".1" stroke="#b99b68" stroke-opacity=".56"/>
+      <circle cx="17" cy="17" r="4" fill="#d4bd91" filter="url(#glow)"/>
+      <text x="31" y="22" fill="#e5d8bf" font-size="11" letter-spacing="1.6" font-weight="650">BUILDING IN PUBLIC</text>
+    </g>
+  </g>
+
+  <g fill="none" stroke="url(#metal)" stroke-width="1.15">
+    <ellipse cx="940" cy="282" rx="244" ry="91" transform="rotate(-24 940 282)" opacity=".72"/>
+    <ellipse cx="940" cy="282" rx="244" ry="91" transform="rotate(37 940 282)" opacity=".42"/>
+    <ellipse cx="940" cy="282" rx="190" ry="145" transform="rotate(82 940 282)" opacity=".2"/>
+  </g>
+  <g fill="none" stroke="#c9ad79" stroke-width="1">
+    <ellipse cx="940" cy="282" rx="275" ry="102" transform="rotate(11 940 282)" opacity=".13"/>
+    <ellipse cx="940" cy="282" rx="210" ry="166" transform="rotate(-53 940 282)" opacity=".17"/>
+  </g>
+
+  <circle cx="940" cy="282" r="137" fill="url(#sphere)" stroke="#e4d2ad" stroke-opacity=".65" stroke-width="1.4"/>
+  <g clip-path="url(#sphereClip)" fill="none">
+    <path d="M790 246Q940 152 1090 246M790 282Q940 208 1090 282M790 318Q940 392 1090 318" stroke="#f6e8ca" stroke-opacity=".42" stroke-width="1"/>
+    <ellipse cx="940" cy="282" rx="51" ry="137" stroke="#f7e9c9" stroke-opacity=".38"/>
+    <ellipse cx="940" cy="282" rx="95" ry="137" stroke="#f7e9c9" stroke-opacity=".27"/>
+    <path d="M811 194L1069 370M807 348L1072 190" stroke="#f7e9c9" stroke-opacity=".17"/>
+    <path d="M803 280H1078" stroke="#fff7e8" stroke-opacity=".55" stroke-width="1.4"/>
+    <path d="M940 142V422" stroke="#fff7e8" stroke-opacity=".28"/>
+    <circle cx="902" cy="230" r="43" fill="#fff0d1" opacity=".13" filter="url(#soft)"/>
+  </g>
+  <circle cx="940" cy="282" r="137" fill="none" stroke="#fff5de" stroke-opacity=".48" stroke-width="1"/>
+  <circle cx="940" cy="282" r="151" fill="none" stroke="#d0b485" stroke-opacity=".23" stroke-width="1" stroke-dasharray="2 7"/>
+
+  <g fill="none" stroke="#d9c49c" stroke-width="1.3" filter="url(#glow)">
+    <path d="M723 177L746 164L758 170" opacity=".8"/>
+    <path d="M1118 387L1145 400L1158 392" opacity=".7"/>
+  </g>
+  <g fill="#e7d4ae" filter="url(#glow)">
+    <circle cx="723" cy="177" r="3.2"/>
+    <circle cx="1158" cy="392" r="3"/>
+    <circle cx="832" cy="74" r="2"/>
+  </g>
+  <g font-family="Inter,ui-sans-serif,system-ui,sans-serif" fill="#b9aa8d">
+    <text x="1110" y="151" font-size="10" letter-spacing="2">01 / CREATE</text>
+    <text x="1094" y="438" font-size="10" letter-spacing="2">02 / REFINE</text>
+    <text x="764" y="492" font-size="10" letter-spacing="2">SYSTEMS IN MOTION</text>
+  </g>
+  <g transform="translate(1190 58)" opacity=".75">
+    <path d="M0 0V34M-17 17H17" stroke="#cbb58d" stroke-width="1"/>
+    <circle r="5" fill="none" stroke="#cbb58d"/>
+  </g>
+  <path d="M0 535H1280" stroke="url(#line)" stroke-width="1"/>
+</svg>
