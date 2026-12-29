@@ -57,6 +57,7 @@ My current work is hands-on: understand a problem, design a system, implement it
 
 - [Interactive portfolio](https://xai-bjr.github.io/xai-bjr/)
 - [Engineering brief](docs/engineering-brief.md)
+- [Pages deployment setup](docs/deployment.md)
 - [All public repositories](https://github.com/xai-bjr?tab=repositories)
 
 ## Contact
