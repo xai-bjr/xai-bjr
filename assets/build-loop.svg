@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
+  <title id="title">The engineering loop</title>
+  <desc id="desc">A five-stage process: understand, design, build, validate, and improve.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#796345"/><stop offset=".5" stop-color="#dfc79b"/><stop offset="1" stop-color="#796345"/>
+    </linearGradient>
+    <filter id="shadow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="1200" height="180" rx="18" fill="#0d0e0d"/>
+  <path d="M120 66H1080" stroke="#756348" stroke-opacity=".48" stroke-width="2"/>
+  <path d="M120 66H1080" stroke="url(#gold)" stroke-width="1.2" stroke-dasharray="3 8"/>
+  <g font-family="Inter,ui-sans-serif,system-ui,sans-serif" text-anchor="middle">
+    <g transform="translate(120 66)">
+      <circle r="28" fill="#d5bc8c" opacity=".12" filter="url(#shadow)"/><circle r="22" fill="#171713" stroke="#c7aa77"/>
+      <path d="M-8 2L0-8L8 2L0 11Z" fill="none" stroke="#e4d2ac" stroke-width="1.5"/>
+      <text y="62" fill="#f0e8d9" font-size="13" font-weight="650" letter-spacing="1.8">UNDERSTAND</text><text y="82" fill="#8f8779" font-size="10" letter-spacing="1">DEFINE THE PROBLEM</text>
+    </g>
+    <g transform="translate(360 66)">
+      <circle r="28" fill="#d5bc8c" opacity=".12" filter="url(#shadow)"/><circle r="22" fill="#171713" stroke="#c7aa77"/>
+      <path d="M-9-7H9V7H-9ZM-4-12H4M-4 12H4" fill="none" stroke="#e4d2ac" stroke-width="1.5"/>
+      <text y="62" fill="#f0e8d9" font-size="13" font-weight="650" letter-spacing="1.8">DESIGN</text><text y="82" fill="#8f8779" font-size="10" letter-spacing="1">PLAN THE SYSTEM</text>
+    </g>
+    <g transform="translate(600 66)">
+      <circle r="31" fill="#d5bc8c" opacity=".18" filter="url(#shadow)"/><circle r="24" fill="#211d16" stroke="#e0c491" stroke-width="1.4"/>
+      <path d="M-9-8L0-13L9-8V8L0 13L-9 8Z" fill="none" stroke="#f2dfba" stroke-width="1.5"/><path d="M0-13V13M-9-8L9 8M9-8L-9 8" stroke="#d0b486" stroke-width="1"/>
+      <text y="62" fill="#f0e8d9" font-size="13" font-weight="700" letter-spacing="1.8">BUILD</text><text y="82" fill="#bca77f" font-size="10" letter-spacing="1">IMPLEMENT WITH INTENT</text>
+    </g>
+    <g transform="translate(840 66)">
+      <circle r="28" fill="#d5bc8c" opacity=".12" filter="url(#shadow)"/><circle r="22" fill="#171713" stroke="#c7aa77"/>
+      <path d="M-10 0L-3 7L11-8" fill="none" stroke="#e4d2ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="62" fill="#f0e8d9" font-size="13" font-weight="650" letter-spacing="1.8">VALIDATE</text><text y="82" fill="#8f8779" font-size="10" letter-spacing="1">TEST WHAT MATTERS</text>
+    </g>
+    <g transform="translate(1080 66)">
+      <circle r="28" fill="#d5bc8c" opacity=".12" filter="url(#shadow)"/><circle r="22" fill="#171713" stroke="#c7aa77"/>
+      <path d="M-9 7A12 12 0 1 1 8 8M8 8V0M8 8H0" fill="none" stroke="#e4d2ac" stroke-width="1.5" stroke-linecap="round"/>
+      <text y="62" fill="#f0e8d9" font-size="13" font-weight="650" letter-spacing="1.8">IMPROVE</text><text y="82" fill="#8f8779" font-size="10" letter-spacing="1">ITERATE AND DOCUMENT</text>
+    </g>
+  </g>
+</svg>
