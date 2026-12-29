@@ -6,7 +6,7 @@
 
 <a href="https://xai-bjr.github.io/TechValorPK-Offical-website/"><img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-TECHVALORPK-c5aa79?style=for-the-badge&labelColor=111210" alt="Explore portfolio"></a>
 &nbsp;
-<a href="https://github.com/xai-bjr?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20PROJECTS- GITHUB-f0ece2?style=for-the-badge&labelColor=111210" alt="View GitHub projects"></a>
+<a href="https://github.com/xai-bjr?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20PROJECTS-GITHUB-f0ece2?style=for-the-badge&labelColor=111210" alt="View GitHub projects"></a>
 &nbsp;
 <a href="mailto:bjr.xai@gmail.com"><img src="https://img.shields.io/badge/CONTACT-EMAIL-c5aa79?style=for-the-badge&labelColor=111210" alt="Contact by email"></a>
 
