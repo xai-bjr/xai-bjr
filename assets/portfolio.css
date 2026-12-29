@@ -273,3 +273,10 @@ h2{font-size:clamp(37px,5vw,58px);font-weight:500;line-height:1.13;letter-spacin
  .frontier-note{grid-template-columns:1fr;gap:17px;margin-top:32px;padding-top:25px}.frontier-note h3{font-size:21px}
  .truth-note{padding:15px}
 }
+
+
+.signal-row{display:flex;align-items:flex-start;gap:28px;margin-top:29px;padding-top:18px;border-top:1px solid var(--line);max-width:565px}
+.signal-row div{display:flex;flex-direction:column;gap:3px}
+.signal-row strong{font:500 20px var(--mono);letter-spacing:-1px;color:var(--gold-bright)}
+.signal-row span{font:8px var(--mono);letter-spacing:1px;color:#807969}
+@media(max-width:680px){.signal-row{gap:16px;justify-content:space-between}.signal-row strong{font-size:18px}.signal-row span{font-size:7px;letter-spacing:.45px}}
