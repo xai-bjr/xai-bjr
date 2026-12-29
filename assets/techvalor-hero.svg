@@ -70,7 +70,7 @@
   </g>
 
   <g fill="none" stroke="url(#metal)" stroke-width="1.15">
-    <ellipse cx="940" cy="282" rx="244" ry="91" transform="rotate(-24 940 282)" opacity=".72"/>
+    <g><ellipse cx="940" cy="282" rx="244" ry="91" transform="rotate(-24 940 282)" opacity=".72"/><animateTransform attributeName="transform" type="rotate" from="0 940 282" to="360 940 282" dur="96s" repeatCount="indefinite"/></g>
     <ellipse cx="940" cy="282" rx="244" ry="91" transform="rotate(37 940 282)" opacity=".42"/>
     <ellipse cx="940" cy="282" rx="190" ry="145" transform="rotate(82 940 282)" opacity=".2"/>
   </g>
